@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"r1c1","type":"text","text":"","x":0,"y":0,"width":120,"height":120,"color":"3"},
+		{"id":"r1c2","type":"text","text":"","x":130,"y":0,"width":120,"height":120,"color":"5"},
+		{"id":"r1c3","type":"text","text":"","x":260,"y":0,"width":120,"height":120,"color":"3"},
+		{"id":"r1c4","type":"text","text":"","x":390,"y":0,"width":120,"height":120,"color":"5"},
+		{"id":"r1c5","type":"text","text":"","x":520,"y":0,"width":120,"height":120,"color":"3"},
+		{"id":"r2c1","type":"text","text":"","x":0,"y":130,"width":120,"height":120,"color":"5"},
+		{"id":"r2c2","type":"text","text":"","x":130,"y":130,"width":120,"height":120,"color":"3"},
+		{"id":"r2c3","type":"text","text":"","x":260,"y":130,"width":120,"height":120,"color":"5"},
+		{"id":"r2c4","type":"text","text":"","x":390,"y":130,"width":120,"height":120,"color":"3"},
+		{"id":"r2c5","type":"text","text":"","x":520,"y":130,"width":120,"height":120,"color":"5"},
+		{"id":"r3c1","type":"text","text":"","x":0,"y":260,"width":120,"height":120,"color":"3"},
+		{"id":"r3c2","type":"text","text":"","x":130,"y":260,"width":120,"height":120,"color":"5"},
+		{"id":"r3c3","type":"text","text":"### FREE","x":260,"y":260,"width":120,"height":120,"color":"6"},
+		{"id":"r3c4","type":"text","text":"","x":390,"y":260,"width":120,"height":120,"color":"5"},
+		{"id":"r3c5","type":"text","text":"","x":520,"y":260,"width":120,"height":120,"color":"3"},
+		{"id":"r4c1","type":"text","text":"","x":0,"y":390,"width":120,"height":120,"color":"5"},
+		{"id":"r4c2","type":"text","text":"","x":130,"y":390,"width":120,"height":120,"color":"3"},
+		{"id":"r4c3","type":"text","text":"","x":260,"y":390,"width":120,"height":120,"color":"5"},
+		{"id":"r4c4","type":"text","text":"","x":390,"y":390,"width":120,"height":120,"color":"3"},
+		{"id":"r4c5","type":"text","text":"","x":520,"y":390,"width":120,"height":120,"color":"5"},
+		{"id":"r5c1","type":"text","text":"","x":0,"y":520,"width":120,"height":120,"color":"3"},
+		{"id":"r5c2","type":"text","text":"","x":130,"y":520,"width":120,"height":120,"color":"5"},
+		{"id":"r5c3","type":"text","text":"","x":260,"y":520,"width":120,"height":120,"color":"3"},
+		{"id":"r5c4","type":"text","text":"","x":390,"y":520,"width":120,"height":120,"color":"5"},
+		{"id":"r5c5","type":"text","text":"","x":520,"y":520,"width":120,"height":120,"color":"3"},
+		{"id":"title","type":"text","text":"# 202X Bingo Card ","x":190,"y":-120,"width":260,"height":80,"color":"4"}
+	],
+	"edges":[]
+}
